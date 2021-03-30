@@ -1,4 +1,6 @@
-### `users`
+<div align="center"><img src="https://i.insider.com/5fdbbdffd366e60018098bdc?width=1000&format=jpeg&auto=webp" width="380"></div>
+
+## `users`
 
 | **column name**   | **data type** | **details**               |
 |-------------------|---------------|---------------------------|
@@ -15,7 +17,7 @@
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 
-### `stocks`
+## `stocks`
 
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
@@ -30,7 +32,7 @@
 - index on `name`
 - index on `ticker, unique: true`
 
-### `cryptocurrency`
+## `cryptocurrency`
 
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
@@ -44,7 +46,7 @@
 - index on `name`
 - index on `ticker, unique: true`
 
-### `assets`
+## `assets`
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
@@ -58,7 +60,7 @@
 - `stock_id` references `stocks`
 - index on `[:owner_id, :stock_id], unique: true`
 
-### `watchlist`
+## `watchlist`
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
