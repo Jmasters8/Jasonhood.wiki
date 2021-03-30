@@ -1,4 +1,3 @@
-
 <div align="center">
 <h3>Welcome to the RobinhoodClone wiki!</h3>
 <br/>
