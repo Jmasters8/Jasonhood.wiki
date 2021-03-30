@@ -1,4 +1,26 @@
-# This is an MVP list.
+# MVP list
 
-1. Hosting on Heroku (4/6/2021)
-2. User auth (4/5/2021)
+Jasonhood (not sure about this one yet), a Robinhood clone, is a financial services company that focuses on offering commission-free trades of stocks, cryptocurrency, and exchange-traded funds.
+
+## 1. Hosting on Heroku (4/6/2021)
+
+## 2. New account creation, login, and guest/demo login (4/5/2021, 2 days)
+- Users can sign up, log in, and log out
+- Users can use a demo login to experience the site without having to create an account
+- Users won't be able to use certain features that are only available if logged in (most of the functionality of the website requires the user to be logged in).
+
+## 3. Dashboard + Portfolio (4/7/2021, 3 days)
+- Users have a private portfolio of their own assets
+- Dashboard also displays recent stock-related news articles 
+
+## 4. Asset/Stock Detail
+- Assets/stocks/cryptocurrency have price/description that need to be displayed.
+ 
+
+## 5. Watchlist
+- Users are associated with a watchlist where they can add/remove assets to keep track of.
+- Each asset in a user's watchlist will contain the ticker, price, and price percentage change
+
+## 6. Asset/Stock Search
+- Users are able to search for a specific stock/cryptocurrency. 
+- Should have a drop down displaying certain stocks/cryptocurrency
