@@ -15,14 +15,16 @@ Jasonhood (not sure about this one yet), a Robinhood clone, is a financial servi
 - Users have a private portfolio of their own assets
 - Dashboard also displays recent stock-related news articles 
 
-## 4. Asset/Stock Detail
+## 4. Asset/Stock Detail (5/12/2021, 2 days)
 - Assets/stocks/cryptocurrency have price/description that need to be displayed.
  
 
-## 5. Watchlist
+## 5. Watchlist (5/14/2021, 2 days)
 - Users are associated with a watchlist where they can add/remove assets to keep track of.
 - Each asset in a user's watchlist will contain the ticker, price, and price percentage change
 
-## 6. Asset/Stock Search
+## 6. Asset/Stock Search (5/16/2021, 1 day)
 - Users are able to search for a specific stock/cryptocurrency. 
 - Should have a drop down displaying certain stocks/cryptocurrency
+
+## 7. Production README (5/16/2021, 0.5 days)
