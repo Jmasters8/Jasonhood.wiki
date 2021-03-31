@@ -1,4 +1,4 @@
-<div align="center"><img src="https://i.imgur.com/DgnEKHX.jpg" width="580"></div>
+<div align="center"><img src="https://i.imgur.com/cMynE7z.jpg" width="580"></div>
 
 # MVP list
 
