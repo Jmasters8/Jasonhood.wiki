@@ -50,7 +50,7 @@
     nightMode: true/false,
   },
   errors: {
-    login: ["Unable to log in with provided credentials."]
+    login: ["Unable to log in with provided credentials."],
     stockShowPage: ["You don’t have enough buying power for this order.", "Your order must be for at least $1.00"]
   },
   session: {
