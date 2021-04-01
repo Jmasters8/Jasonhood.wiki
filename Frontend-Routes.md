@@ -1,0 +1,12 @@
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/stocks/:stockId`
+  * `tradeForm?`
+* `/cryptocurrency/:cryptocurrencyId`
+  * `tradeForm?`
+* `/watchlists`
+  * `/watchlistId`
