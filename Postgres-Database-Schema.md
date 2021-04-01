@@ -53,6 +53,7 @@
 | `id`            | integer       | not null, primary key          |
 | `owner_id`      | integer       | not null, indexed, foreign key |
 | `stock_id`      | integer       | not null indexed, foreign key  |
+| `amount`        | integer       | not null indexed, foreign key  |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
