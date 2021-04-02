@@ -18,7 +18,7 @@
 - `GET /api/assets` - returns list of assets
 - `GET /api/assets/:id` - returns specific asset **?**
 - `POST /api/assets` - purchasing a stock/crypto/asset will add that specific asset to asset list
-- `DELETE /api/assets/:id - selling a stock/crypto/asset will remove that specific asset from asset list
+- `DELETE /api/assets/:id` - selling a stock/crypto/asset will remove that specific asset from asset list
 ### **`watchlists`**
 - `GET /api/watchlists` - returns list of watchlists
 - `GET /api/watchlist/:id` - returns specific watchlist **?**
