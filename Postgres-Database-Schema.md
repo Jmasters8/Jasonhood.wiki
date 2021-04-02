@@ -1,5 +1,3 @@
-<div align="center"><img src="https://i.imgur.com/cMynE7z.jpg" width="500"></div>
-
 ## `users`
 
 | **column name**   | **data type** | **details**               |
