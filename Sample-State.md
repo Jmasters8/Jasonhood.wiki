@@ -1,4 +1,3 @@
-<div align="center"><img src="https://i.imgur.com/cMynE7z.jpg" width="500"></div>
 
 ```javascript
 {
