@@ -23,4 +23,4 @@
 - `GET /api/watchlists` - returns list of watchlists
 - `GET /api/watchlist/:id` - returns specific watchlist **?**
 - `POST /api/watchlist/:id` - creates a watchlist
-- `PATCH /api/watchlist/:id - buying/selling a stock/crypto/asset will add/remove that specific asset from watchlist
+- `PATCH /api/watchlist/:id` - buying/selling a stock/crypto/asset will add/remove that specific asset from watchlist
