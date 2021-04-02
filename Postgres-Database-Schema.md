@@ -74,4 +74,5 @@
 
 - `watcher_id` references `users`
 - `stock_id` references `stocks`
-- index on `[:watcher_id, :stock_id], unique: true`
+- `crypto_id` references `cryptocurrency`
+- index on `[:watcher_id, :stock_id, :crypto_id], unique: true`
