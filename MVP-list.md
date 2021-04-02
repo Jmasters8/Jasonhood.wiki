@@ -1,5 +1,3 @@
-<div align="center"><img src="https://i.imgur.com/cMynE7z.jpg" width="500"></div>
-
 # MVP list
 
 Jasonhood (not sure about this one yet), a Robinhood clone, is a financial services company that focuses on offering commission-free trades of stocks, cryptocurrency, and exchange-traded funds.
