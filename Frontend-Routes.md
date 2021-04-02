@@ -4,7 +4,7 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `feed`
+* `/feed`
   * `Main page for assets/watchlists`
 * `/stocks/:stockId`
   * `tradeForm?`
