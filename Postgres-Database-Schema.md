@@ -68,6 +68,7 @@
 | `id`            | integer       | not null, primary key          |
 | `watcher_id`    | integer       | not null, indexed, foreign key |
 | `stock_id`      | integer       | not null indexed, foreign key  |
+| `crypto_id`     | integer       | not null indexed, foreign key  |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
