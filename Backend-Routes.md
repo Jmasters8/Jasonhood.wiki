@@ -19,8 +19,15 @@
 - `GET /api/assets/:id` - returns specific asset **?**
 - `POST /api/assets` - purchasing a stock/crypto/asset will add that specific asset to asset list
 - `DELETE /api/assets/:id` - selling a stock/crypto/asset will remove that specific asset from asset list
-### **`watchlists`**
-- `GET /api/watchlists` - returns list of watchlists
-- `GET /api/watchlist/:id` - returns specific watchlist **?**
-- `POST /api/watchlist/:id` - creates a watchlist
+### **`watchlist stocks`**
+- `GET /api/watchlists` - returns list of watchlist stocks
+- `GET /api/watchlist_item/:id` - returns specific watchlist stock **?**
+- `POST /api/watchlist/:id` - adds a stock to watchlist
 - `PATCH /api/watchlist/:id` - buying/selling a stock/crypto/asset will add/remove that specific asset from watchlist
+- `DELETE /api/watchlist/:id` - removes a stock from watchlist
+### **`watchlist crypto`**
+- `GET /api/watchlists` - returns list of watchlist crypto
+- `GET /api/watchlist_item/:id` - returns specific watchlist crypto**?**
+- `POST /api/watchlist/:id` - adds a cryptoto watchlist
+- `PATCH /api/watchlist/:id` - buying/selling a stock/crypto/asset will add/remove that specific asset from watchlist
+- `DELETE /api/watchlist/:id` - removes a crypto from watchlist
