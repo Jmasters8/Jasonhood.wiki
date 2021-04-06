@@ -3,15 +3,15 @@
 | **column name**   | **data type** | **details**               |
 |-------------------|---------------|---------------------------|
 | `id`              | integer       | not null, primary key     |
-| `name`            | string        | not null, indexed         |
+| `first_name`      | string        | not null                  |
+| `last_name`       | string        | not null                  |
 | `email`           | string        | not null, indexed, unique |
-| `buying_power`    | integer       | not null                  |
+| `buying_power`    | integer       | default: 0                |
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, indexed, unique |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
-- index on `name`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 
@@ -71,8 +71,7 @@
 
 - `watcher_id` references `users`
 - `stock_id` references `stocks`
-- `crypto_id` references `cryptocurrency`
-- index on `[:watcher_id, :stock_id, :crypto_id], unique: true`
+- index on `[:watcher_id, :stock_id], unique: true`
 
 ## `watched crypto`
 
@@ -85,6 +84,5 @@
 | `updated_at`    | datetime      | not null                       |
 
 - `watcher_id` references `users`
-- `stock_id` references `stocks`
 - `crypto_id` references `cryptocurrency`
-- index on `[:watcher_id, :stock_id, :crypto_id], unique: true`
+- index on `[:watcher_id, :crypto_id], unique: true`
