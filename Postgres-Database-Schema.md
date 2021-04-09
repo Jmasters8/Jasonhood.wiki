@@ -44,7 +44,7 @@
 - index on `name`
 - index on `ticker, unique: true`
 
-## `assets`
+## `stock_assets`
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
@@ -58,6 +58,21 @@
 - `owner_id` references `users`
 - `stock_id` references `stocks`
 - index on `[:owner_id, :stock_id], unique: true`
+
+## `crypto_assets`
+
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `owner_id`      | integer       | not null, indexed, foreign key |
+| `crypto_id`     | integer       | not null indexed, foreign key  |
+| `amount`        | integer       | not null indexed, foreign key  |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+
+- `owner_id` references `users`
+- `crypto_id` references `crpytocurrency`
+- index on `[:owner_id, :crypto_id], unique: true`
 
 ## `watched stocks`
 
